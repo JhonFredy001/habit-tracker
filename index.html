@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rastreador de Hábitos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🔥 Mis Hábitos</h1>
+      <p class="subtitle">Marca cada día, construye una racha.</p>
+    </header>
+
+    <form id="add-form" class="add-form">
+      <input type="text" id="habit-input" placeholder="Nuevo hábito (ej. Leer 10 páginas)" autocomplete="off" required>
+      <button type="submit">Añadir</button>
+    </form>
+
+    <div id="habit-list" class="habit-list"></div>
+
+    <p id="empty-state" class="empty-state">Aún no tienes hábitos. ¡Añade el primero! 👆</p>
+  </div>
+
+  <template id="habit-template">
+    <div class="habit-card">
+      <div class="habit-header">
+        <div class="habit-title">
+          <button class="today-toggle" title="Marcar hoy"></button>
+          <span class="habit-name"></span>
+        </div>
+        <div class="habit-actions">
+          <span class="streak-badge"></span>
+          <button class="delete-btn" title="Eliminar hábito">✕</button>
+        </div>
+      </div>
+      <div class="heatmap"></div>
+    </div>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
